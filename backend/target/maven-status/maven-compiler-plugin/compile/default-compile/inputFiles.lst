@@ -1,0 +1,16 @@
+C:\Users\kiiye\Desktop\SpringBoot\backend\src\main\java\com\example\library\entity\Book.java
+C:\Users\kiiye\Desktop\SpringBoot\backend\src\main\java\com\example\library\dto\BookDTO.java
+C:\Users\kiiye\Desktop\SpringBoot\backend\src\main\java\com\example\library\controller\BookController.java
+C:\Users\kiiye\Desktop\SpringBoot\backend\src\main\java\com\example\library\entity\BorrowRecord.java
+C:\Users\kiiye\Desktop\SpringBoot\backend\src\main\java\com\example\library\service\impl\BorrowRecordServiceImpl.java
+C:\Users\kiiye\Desktop\SpringBoot\backend\src\main\java\com\example\library\exception\GlobalExceptionHandler.java
+C:\Users\kiiye\Desktop\SpringBoot\backend\src\main\java\com\example\library\service\BorrowRecordService.java
+C:\Users\kiiye\Desktop\SpringBoot\backend\src\main\java\com\example\library\repository\BookRepository.java
+C:\Users\kiiye\Desktop\SpringBoot\backend\src\main\java\com\example\library\LibraryManagementApplication.java
+C:\Users\kiiye\Desktop\SpringBoot\backend\src\main\java\com\example\library\service\BookService.java
+C:\Users\kiiye\Desktop\SpringBoot\backend\src\main\java\com\example\library\dto\ApiResponse.java
+C:\Users\kiiye\Desktop\SpringBoot\backend\src\main\java\com\example\library\service\impl\BookServiceImpl.java
+C:\Users\kiiye\Desktop\SpringBoot\backend\src\main\java\com\example\library\controller\BorrowRecordController.java
+C:\Users\kiiye\Desktop\SpringBoot\backend\src\main\java\com\example\library\repository\BorrowRecordRepository.java
+C:\Users\kiiye\Desktop\SpringBoot\backend\src\main\java\com\example\library\config\WebConfig.java
+C:\Users\kiiye\Desktop\SpringBoot\backend\src\main\java\com\example\library\dto\BorrowRecordDTO.java

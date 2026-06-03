@@ -1,0 +1,16 @@
+com\example\library\config\WebConfig.class
+com\example\library\service\BorrowRecordService.class
+com\example\library\repository\BookRepository.class
+com\example\library\controller\BorrowRecordController.class
+com\example\library\dto\BookDTO.class
+com\example\library\dto\ApiResponse.class
+com\example\library\exception\GlobalExceptionHandler.class
+com\example\library\entity\Book.class
+com\example\library\dto\BorrowRecordDTO.class
+com\example\library\service\BookService.class
+com\example\library\entity\BorrowRecord.class
+com\example\library\service\impl\BorrowRecordServiceImpl.class
+com\example\library\LibraryManagementApplication.class
+com\example\library\controller\BookController.class
+com\example\library\repository\BorrowRecordRepository.class
+com\example\library\service\impl\BookServiceImpl.class
